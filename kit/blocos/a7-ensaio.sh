@@ -1,4 +1,4 @@
-K=~/projetos/loop-r-eng-aprende-v72/kit
+K=~/projetos/arckhe-loop-r-eng-aprende-v72/kit
 E=${TMPDIR:-/tmp}/ensaio-aprende/a7; rm -rf $E; mkdir -p $E
 bash $K/novo-sistema.sh $E/sis > /dev/null; export RASTRO=$E/rastros.jsonl
 c() { TOKENS_FALSOS="$2" AGENTE="bash $K/agente-falso.sh $1" bash $K/experimento.sh $E/sis "$1" > /dev/null; }

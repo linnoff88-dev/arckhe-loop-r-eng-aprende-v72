@@ -1,4 +1,4 @@
-K=~/projetos/loop-r-eng-aprende-v72/kit
+K=~/projetos/arckhe-loop-r-eng-aprende-v72/kit
 E=${TMPDIR:-/tmp}/ensaio-aprende/a6; rm -rf $E; mkdir -p $E
 echo "## sem guarda: a métrica sobe e o sistema nêo melhora"
 for m in decora mexe-casos; do

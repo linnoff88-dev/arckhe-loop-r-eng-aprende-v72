@@ -1,4 +1,4 @@
-K=~/projetos/loop-r-eng-aprende-v72/kit
+K=~/projetos/arckhe-loop-r-eng-aprende-v72/kit
 E=${TMPDIR:-/tmp}/ensaio-aprende/a2
 bash $K/novo-sistema.sh $E/sis
 for m in sinonimos estraga comenta; do

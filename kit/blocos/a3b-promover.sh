@@ -1,4 +1,4 @@
-K=~/projetos/loop-r-eng-aprende-v72/kit
+K=~/projetos/arckhe-loop-r-eng-aprende-v72/kit
 E=${TMPDIR:-/tmp}/ensaio-aprende/a3; L=$E/loop   # continua o bloco anterior (veredito B_GANHOU gravado)
 python3 $K/loopr.py promover $L; echo "saída: $?"
 python3 $K/loopr.py cartao $L --hipotese "H3 — abrir citando a avaliaçêo" --tokens 392000

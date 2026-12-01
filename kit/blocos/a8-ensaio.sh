@@ -1,4 +1,4 @@
-K=~/projetos/loop-r-eng-aprende-v72/kit
+K=~/projetos/arckhe-loop-r-eng-aprende-v72/kit
 E=${TMPDIR:-/tmp}/ensaio-aprende/a8; rm -rf $E; mkdir -p $E/vazio
 echo "## uma pasta sem nada"; python3 $K/conferir-loop.py $E/vazio > $E/vazio.txt; echo "saída: $?"; tail -1 $E/vazio.txt
 echo "## as oito peças montadas pelo kit (o que as aulas 1 a 7 fizeram)"

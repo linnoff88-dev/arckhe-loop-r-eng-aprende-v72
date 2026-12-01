@@ -74,7 +74,7 @@
         {
           "rot": "Terminal · cost-free rehearsal",
           "icone": "terminal",
-          "conteudo": "K=~/projetos/loop-r-eng-aprende-v72/kit\nE=${TMPDIR:-/tmp}/ensaio-aprende/a7; rm -rf $E; mkdir -p $E\nbash $K/novo-sistema.sh $E/sis > /dev/null; export RASTRO=$E/rastros.jsonl\nc() { TOKENS_FALSOS=\"$2\" AGENTE=\"bash $K/agente-falso.sh $1\" bash $K/experimento.sh $E/sis \"$1\" > /dev/null; }\nc comenta \"8000 500\"; c sinonimos \"9000 700\"; c estraga \"41000 3000\"   # made-up tokens for the rehearsal\nc falha \"0 0\"; c falha \"0 0\"; c falha \"0 0\"\necho \"## uma linha do rastro\"; sed -n 2p $RASTRO\necho \"## custo por ciclo\"; python3 $K/custo-ciclo.py $RASTRO --teto 50000; echo \"saída: $?\""
+          "conteudo": "K=~/projetos/arckhe-loop-r-eng-aprende-v72/kit\nE=${TMPDIR:-/tmp}/ensaio-aprende/a7; rm -rf $E; mkdir -p $E\nbash $K/novo-sistema.sh $E/sis > /dev/null; export RASTRO=$E/rastros.jsonl\nc() { TOKENS_FALSOS=\"$2\" AGENTE=\"bash $K/agente-falso.sh $1\" bash $K/experimento.sh $E/sis \"$1\" > /dev/null; }\nc comenta \"8000 500\"; c sinonimos \"9000 700\"; c estraga \"41000 3000\"   # made-up tokens for the rehearsal\nc falha \"0 0\"; c falha \"0 0\"; c falha \"0 0\"\necho \"## uma linha do rastro\"; sed -n 2p $RASTRO\necho \"## custo por ciclo\"; python3 $K/custo-ciclo.py $RASTRO --teto 50000; echo \"saída: $?\""
         }
       ],
       "saida": {
@@ -95,7 +95,7 @@
         {
           "rot": "Terminal · real, one call",
           "icone": "terminal",
-          "conteudo": "K=~/projetos/loop-r-eng-aprende-v72/kit\nE=${TMPDIR:-/tmp}/ensaio-aprende/a7      # the rehearsal above\nRASTRO=$E/rastros.jsonl AGENTE=\"bash $K/agente-claude.sh\" bash $K/experimento.sh $E/sis \"claude\"; echo \"saída: $?\"\ntail -1 $E/rastros.jsonl | python3 -c 'import json,sys; d=json.load(sys.stdin); print(\"tokens:\", \"sim\" if (d[\"tokens_entrada\"] or 0) > 0 else \"nêo\", \"·\", d[\"status\"])'"
+          "conteudo": "K=~/projetos/arckhe-loop-r-eng-aprende-v72/kit\nE=${TMPDIR:-/tmp}/ensaio-aprende/a7      # the rehearsal above\nRASTRO=$E/rastros.jsonl AGENTE=\"bash $K/agente-claude.sh\" bash $K/experimento.sh $E/sis \"claude\"; echo \"saída: $?\"\ntail -1 $E/rastros.jsonl | python3 -c 'import json,sys; d=json.load(sys.stdin); print(\"tokens:\", \"sim\" if (d[\"tokens_entrada\"] or 0) > 0 else \"nêo\", \"·\", d[\"status\"])'"
         }
       ],
       "saida": {
@@ -251,7 +251,7 @@
       "links": [
         {
           "t": "kit/custo-ciclo.py",
-          "href": "https://github.com/linnoff88-dev/loop-r-eng-aprende-v72/blob/main/kit/custo-ciclo.py",
+          "href": "https://github.com/linnoff88-dev/arckhe-loop-r-eng-aprende-v72/blob/main/kit/custo-ciclo.py",
           "icone": "terminal"
         },
         {

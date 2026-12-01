@@ -111,7 +111,7 @@
         {
           "rot": "Terminal · ensayo sin costo",
           "icone": "terminal",
-          "conteudo": "K=~/projetos/loop-r-eng-aprende-v72/kit\nE=${TMPDIR:-/tmp}/ensaio-aprende/a2\nbash $K/novo-sistema.sh $E/sis\nfor m in sinonimos estraga comenta; do\n  AGENTE=\"bash $K/agente-falso.sh $m\" bash $K/experimento.sh $E/sis \"$m\"; echo \"saída: $?\"\ndone\necho \"## results.tsv\"; cut -f1,3- $E/sis/results.tsv\necho \"## git log\"; git -C $E/sis log --format=%s"
+          "conteudo": "K=~/projetos/arckhe-loop-r-eng-aprende-v72/kit\nE=${TMPDIR:-/tmp}/ensaio-aprende/a2\nbash $K/novo-sistema.sh $E/sis\nfor m in sinonimos estraga comenta; do\n  AGENTE=\"bash $K/agente-falso.sh $m\" bash $K/experimento.sh $E/sis \"$m\"; echo \"saída: $?\"\ndone\necho \"## results.tsv\"; cut -f1,3- $E/sis/results.tsv\necho \"## git log\"; git -C $E/sis log --format=%s"
         }
       ],
       "saida": {
@@ -136,7 +136,7 @@
         {
           "rot": "Terminal · real, una llamada",
           "icone": "terminal",
-          "conteudo": "K=~/projetos/loop-r-eng-aprende-v72/kit\nE=${TMPDIR:-/tmp}/ensaio-aprende/a2      # o repo do ensaio acima, já com o keep dos sinônimos\nAGENTE=\"bash $K/agente-claude.sh\" bash $K/experimento.sh $E/sis \"claude: uma mudança\"; echo \"saída: $?\"\necho \"status da última linha: $(tail -1 $E/sis/results.tsv | cut -f5)\""
+          "conteudo": "K=~/projetos/arckhe-loop-r-eng-aprende-v72/kit\nE=${TMPDIR:-/tmp}/ensaio-aprende/a2      # o repo do ensaio acima, já com o keep dos sinônimos\nAGENTE=\"bash $K/agente-claude.sh\" bash $K/experimento.sh $E/sis \"claude: uma mudança\"; echo \"saída: $?\"\necho \"status da última linha: $(tail -1 $E/sis/results.tsv | cut -f5)\""
         },
         {
           "rot": "Archivo · kit/agente-claude.sh",
@@ -162,7 +162,7 @@
         {
           "rot": "Terminal · ensayo, un repo tuyo",
           "icone": "terminal",
-          "conteudo": "K=~/projetos/loop-r-eng-aprende-v72/kit\nE=${TMPDIR:-/tmp}/ensaio-aprende/a2-adaptar; rm -rf $E; mkdir -p $E/repo; cd $E/repo\n# um repo \"seu\": sem results.tsv, sem .gitignore, com o próprio medidor\nprintf 'def dobro(x):\\n    return x + 2\\n' > calc.py\nprintf '1 2\\n2 4\\n5 10\\n0 0\\n' > casos.txt                      # entrada e esperado\ncat > medir.sh <<'FIM'\n# imprime \"<acerto> <ok> <total>\" (o experimento.sh lê o 1º número)\npython3 -c \"\nimport calc\nc = [l.split() for l in open('casos.txt') if l.strip()]\nok = sum(calc.dobro(int(a)) == int(b) for a, b in c)\nprint(f'{ok / len(c):.3f} {ok} {len(c)}')\"\nFIM\ngit init -q -b main; git add -A; git -c user.name=treino -c user.email=treino@exemplo.invalid commit -qm \"v1\"\nexport MEDIR=\"bash medir.sh\" MEDIDOR=\"casos.txt medir.sh\"      # as duas variáveis da adaptaçêo\nbash $K/experimento.sh --congelar . $E/medidor.sha256; export GUARDA=$E/medidor.sha256\nAGENTE=\"echo '# revisado' >> calc.py\" bash $K/experimento.sh . \"comenta\"; echo \"saída: $?\"\nAGENTE=\"printf 'def dobro(x):\\n    return x * 2\\n' > calc.py\" bash $K/experimento.sh . \"corrige\"; echo \"saída: $?\"\nAGENTE=\"echo '3 7' >> casos.txt\" bash $K/experimento.sh . \"mexe nos casos\"; echo \"saída: $?\"\necho \"## results.tsv (criado pelo experimento.sh)\"; cut -f1,3- results.tsv\necho \"## git status (vazio = limpo)\"; git status --short"
+          "conteudo": "K=~/projetos/arckhe-loop-r-eng-aprende-v72/kit\nE=${TMPDIR:-/tmp}/ensaio-aprende/a2-adaptar; rm -rf $E; mkdir -p $E/repo; cd $E/repo\n# um repo \"seu\": sem results.tsv, sem .gitignore, com o próprio medidor\nprintf 'def dobro(x):\\n    return x + 2\\n' > calc.py\nprintf '1 2\\n2 4\\n5 10\\n0 0\\n' > casos.txt                      # entrada e esperado\ncat > medir.sh <<'FIM'\n# imprime \"<acerto> <ok> <total>\" (o experimento.sh lê o 1º número)\npython3 -c \"\nimport calc\nc = [l.split() for l in open('casos.txt') if l.strip()]\nok = sum(calc.dobro(int(a)) == int(b) for a, b in c)\nprint(f'{ok / len(c):.3f} {ok} {len(c)}')\"\nFIM\ngit init -q -b main; git add -A; git -c user.name=treino -c user.email=treino@exemplo.invalid commit -qm \"v1\"\nexport MEDIR=\"bash medir.sh\" MEDIDOR=\"casos.txt medir.sh\"      # as duas variáveis da adaptaçêo\nbash $K/experimento.sh --congelar . $E/medidor.sha256; export GUARDA=$E/medidor.sha256\nAGENTE=\"echo '# revisado' >> calc.py\" bash $K/experimento.sh . \"comenta\"; echo \"saída: $?\"\nAGENTE=\"printf 'def dobro(x):\\n    return x * 2\\n' > calc.py\" bash $K/experimento.sh . \"corrige\"; echo \"saída: $?\"\nAGENTE=\"echo '3 7' >> casos.txt\" bash $K/experimento.sh . \"mexe nos casos\"; echo \"saída: $?\"\necho \"## results.tsv (criado pelo experimento.sh)\"; cut -f1,3- results.tsv\necho \"## git status (vazio = limpo)\"; git status --short"
         }
       ],
       "saida": {
@@ -287,7 +287,7 @@
       "links": [
         {
           "t": "kit/experimento.sh",
-          "href": "https://github.com/linnoff88-dev/loop-r-eng-aprende-v72/blob/main/kit/experimento.sh",
+          "href": "https://github.com/linnoff88-dev/arckhe-loop-r-eng-aprende-v72/blob/main/kit/experimento.sh",
           "icone": "terminal"
         },
         {

@@ -1,8 +1,8 @@
 ï»¿# O loop que aprende ê¢â¬â FormaêÂ§êÂ£o LOOP-R Engenharia (curso 5 de 6, o êÂºltimo)
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
 
 
@@ -32,7 +32,7 @@ Scripts pequenos (python3 + bash + git, sem pip). Os ensaios nêÂ£o chamam m
 git clone https://github.com/linnoff88-dev/loop-r-eng-aprende-v72 ~/projetos/loop-r-eng-aprende-v72
 git clone https://github.com/linnoff88-dev/loop-r ~/projetos/loop-r
 git clone https://github.com/linnoff88-dev/sil-loop-r ~/projetos/sil-loop-r
-bash ~/projetos/loop-r-eng-aprende-v72/kit/blocos/a2-ensaio.sh
+bash ~/projetos/arckhe-loop-r-eng-aprende-v72/kit/blocos/a2-ensaio.sh
 ```
 
 Os dados de vendas do exemplo do LOOP-R sêÂ£o sintêÂ©ticos (gerador com seeds escolhidos); os dados de triagem do kit tambêÂ©m.
@@ -50,6 +50,6 @@ ConteêÂºdo em `conteudo/<idioma>/` (JSON). O HTML êÂ© gerado: `python3
 ---
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="32" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>

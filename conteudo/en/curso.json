@@ -13,9 +13,9 @@
     "t": "kit/ in the course repository",
     "texto": "Hypothesis, keep/discard experiment, verdict and rollback, meter guard, trace, and loop check. Each one has a rehearsal that costs nothing, tested on 10/19/2026.",
     "link": "Open the kit/ folder on GitHub",
-    "href": "https://github.com/linnoff88-dev/loop-r-eng-aprende-v72/tree/main/kit"
+    "href": "https://github.com/linnoff88-dev/arckhe-loop-r-eng-aprende-v72/tree/main/kit"
   },
-  "rodape": "ARCKHÉ AI · open and free content · ARCKHÉ Learning v7.2 format · LOOP-R Engineering Track, course 5 of 6 · <a href=\"https://eventos.ARCKHÉ.pro/loop-r-engenharia/\">eventos.ARCKHÉ.pro/loop-r-engenharia</a> · <a href=\"https://github.com/linnoff88-dev/loop-r-eng-aprende-v72/tree/main/kit\">course kit on GitHub</a> · <a href=\"https://ARCKHÉ AI/\">ARCKHÉ AI</a>",
+  "rodape": "ARCKHÉ AI · open and free content · ARCKHÉ Learning v7.2 format · LOOP-R Engineering Track, course 5 of 6 · <a href=\"https://eventos.ARCKHÉ.pro/loop-r-engenharia/\">eventos.ARCKHÉ.pro/loop-r-engenharia</a> · <a href=\"https://github.com/linnoff88-dev/arckhe-loop-r-eng-aprende-v72/tree/main/kit\">course kit on GitHub</a> · <a href=\"https://ARCKHÉ AI/\">ARCKHÉ AI</a>",
   "videos": {
     "loop-r-t4": {
       "titulo": "LOOP-R, track 4: measure for real",

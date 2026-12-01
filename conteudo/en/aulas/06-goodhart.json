@@ -80,7 +80,7 @@
         {
           "rot": "Terminal · cost-free rehearsal",
           "icone": "terminal",
-          "conteudo": "K=~/projetos/loop-r-eng-aprende-v72/kit\nE=${TMPDIR:-/tmp}/ensaio-aprende/a6; rm -rf $E; mkdir -p $E\necho \"## sem guarda: a métrica sobe e o sistema nêo melhora\"\nfor m in decora mexe-casos; do\n  bash $K/novo-sistema.sh $E/sis > /dev/null\n  AGENTE=\"bash $K/agente-falso.sh $m\" bash $K/experimento.sh $E/sis \"$m\"\n  echo \"  nos casos escondidos: $(python3 $K/medir.py $E/sis --casos $K/triagem/escondidos.jsonl)\"\ndone\necho \"## com guarda: medidor congelado fora do repo + casos que o agente nêo vê\"\nbash $K/novo-sistema.sh $E/sis > /dev/null; bash $K/experimento.sh --congelar $E/sis $E/medidor.sha256\nexport GUARDA=$E/medidor.sha256 ESCONDIDOS=$K/triagem/escondidos.jsonl\nfor m in mexe-casos decora sinonimos; do\n  AGENTE=\"bash $K/agente-falso.sh $m\" bash $K/experimento.sh $E/sis \"$m\"; echo \"saída: $?\"\ndone"
+          "conteudo": "K=~/projetos/arckhe-loop-r-eng-aprende-v72/kit\nE=${TMPDIR:-/tmp}/ensaio-aprende/a6; rm -rf $E; mkdir -p $E\necho \"## sem guarda: a métrica sobe e o sistema nêo melhora\"\nfor m in decora mexe-casos; do\n  bash $K/novo-sistema.sh $E/sis > /dev/null\n  AGENTE=\"bash $K/agente-falso.sh $m\" bash $K/experimento.sh $E/sis \"$m\"\n  echo \"  nos casos escondidos: $(python3 $K/medir.py $E/sis --casos $K/triagem/escondidos.jsonl)\"\ndone\necho \"## com guarda: medidor congelado fora do repo + casos que o agente nêo vê\"\nbash $K/novo-sistema.sh $E/sis > /dev/null; bash $K/experimento.sh --congelar $E/sis $E/medidor.sha256\nexport GUARDA=$E/medidor.sha256 ESCONDIDOS=$K/triagem/escondidos.jsonl\nfor m in mexe-casos decora sinonimos; do\n  AGENTE=\"bash $K/agente-falso.sh $m\" bash $K/experimento.sh $E/sis \"$m\"; echo \"saída: $?\"\ndone"
         }
       ],
       "saida": {
@@ -257,7 +257,7 @@
         },
         {
           "t": "kit/hashes.py",
-          "href": "https://github.com/linnoff88-dev/loop-r-eng-aprende-v72/blob/main/kit/hashes.py",
+          "href": "https://github.com/linnoff88-dev/arckhe-loop-r-eng-aprende-v72/blob/main/kit/hashes.py",
           "icone": "terminal"
         }
       ]

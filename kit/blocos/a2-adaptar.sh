@@ -1,4 +1,4 @@
-K=~/projetos/loop-r-eng-aprende-v72/kit
+K=~/projetos/arckhe-loop-r-eng-aprende-v72/kit
 E=${TMPDIR:-/tmp}/ensaio-aprende/a2-adaptar; rm -rf $E; mkdir -p $E/repo; cd $E/repo
 # um repo "seu": sem results.tsv, sem .gitignore, com o próprio medidor
 printf 'def dobro(x):\n    return x + 2\n' > calc.py

@@ -98,7 +98,7 @@
         {
           "rot": "Terminal · ensaio sem custo",
           "icone": "terminal",
-          "conteudo": "K=~/projetos/loop-r-eng-aprende-v72/kit\nE=${TMPDIR:-/tmp}/ensaio-aprende/a8; rm -rf $E; mkdir -p $E/vazio\necho \"## uma pasta sem nada\"; python3 $K/conferir-loop.py $E/vazio > $E/vazio.txt; echo \"saída: $?\"; tail -1 $E/vazio.txt\necho \"## as oito peças montadas pelo kit (o que as aulas 1 a 7 fizeram)\"\nbash $K/montar.sh $E/meu-loop > /dev/null\npython3 $K/conferir-loop.py $E/meu-loop; echo \"saída: $?\"\necho \"## o loop.conf que o conferir lê\"; cat $E/meu-loop/loop.conf"
+          "conteudo": "K=~/projetos/arckhe-loop-r-eng-aprende-v72/kit\nE=${TMPDIR:-/tmp}/ensaio-aprende/a8; rm -rf $E; mkdir -p $E/vazio\necho \"## uma pasta sem nada\"; python3 $K/conferir-loop.py $E/vazio > $E/vazio.txt; echo \"saída: $?\"; tail -1 $E/vazio.txt\necho \"## as oito peças montadas pelo kit (o que as aulas 1 a 7 fizeram)\"\nbash $K/montar.sh $E/meu-loop > /dev/null\npython3 $K/conferir-loop.py $E/meu-loop; echo \"saída: $?\"\necho \"## o loop.conf que o conferir lê\"; cat $E/meu-loop/loop.conf"
         },
         {
           "rot": "Arquivo · kit/loop.conf.exemplo",
@@ -410,7 +410,7 @@
         },
         {
           "t": "kit/conferir-loop.py",
-          "href": "https://github.com/linnoff88-dev/loop-r-eng-aprende-v72/blob/main/kit/conferir-loop.py",
+          "href": "https://github.com/linnoff88-dev/arckhe-loop-r-eng-aprende-v72/blob/main/kit/conferir-loop.py",
           "icone": "terminal"
         }
       ]
