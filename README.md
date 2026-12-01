@@ -1,55 +1,44 @@
-ï»¿# O loop que aprende ê¢â¬â FormaêÂ§êÂ£o LOOP-R Engenharia (curso 5 de 6, o êÂºltimo)
+[![arckhe-loop-r-eng-aprende-v72 — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-loop-r-eng-aprende-v72/)
 
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
+# O loop que aprende — Formação LOOP-R Engenharia (curso 5 de 6, o último)
 
+Curso aberto e gratuito do ARCKHÉ AI no formato ARCKHÉ AI Learning v7.2, em português, inglês e espanhol:
+**https://linnoff88-dev.github.io/arckhe-loop-r-eng-aprende-v72/** · [EN](https://linnoff88-dev.github.io/arckhe-loop-r-eng-aprende-v72/en/) · [ES](https://linnoff88-dev.github.io/arckhe-loop-r-eng-aprende-v72/es/)
 
-Curso aberto e gratuito do ARCKHÉ AI no formato ARCKHÉ Learning v7.2, em portuguêÂªs, inglêÂªs e espanhol:
-**https://linnoff88-dev.github.io/arckhe-/** êÂ· [EN](https://linnoff88-dev.github.io/arckhe-/en/) êÂ· [ES](https://linnoff88-dev.github.io/arckhe-/es/)
-
-Oito aulas para quem jêÂ¡ usa Claude Code ou Codex no terminal: hipêÂ³tese com nêÂºmero, experimento keep/discard com git (desenho do autoresearch), veredito A/B com guarda-corpos, cartêÂ£o de decisêÂ£o, promoêÂ§êÂ£o e rollback (LOOP-R), liêÂ§êÂµes com aprovaêÂ§êÂ£o em lote e revisêÂ£o (SIL Loop R), regra vinculante no AGENTS.md, o risco de otimizar contra o prêÂ³prio medidor, rastro e custo por ciclo, e a montagem das oito peêÂ§as no seu sistema.
+Oito aulas para quem já usa Claude Code ou Codex no terminal: hipótese com número, experimento keep/discard com git (desenho do autoresearch), veredito A/B com guarda-corpos, cartão de decisão, promoção e rollback (LOOP-R), lições com aprovação em lote e revisão (SIL Loop R), regra vinculante no AGENTS.md, o risco de otimizar contra o próprio medidor, rastro e custo por ciclo, e a montagem das oito peças no seu sistema.
 
 ## O kit (`kit/`)
 
-Scripts pequenos (python3 + bash + git, sem pip). Os ensaios nêÂ£o chamam modelo; `agente-claude.sh` êÂ© o êÂºnico que chama (`claude -p --tools "" --output-format json`, pela sua assinatura). O kit lêÂª os repositêÂ³rios pêÂºblicos [loop-r](https://github.com/linnoff88-dev/loop-r) e [sil-loop-r](https://github.com/linnoff88-dev/sil-loop-r) em `~/projetos`, e nunca grava neles.
+Scripts pequenos (python3 + bash + git, sem pip). Os ensaios não chamam modelo; `agente-claude.sh` é o único que chama (`claude -p --tools "" --output-format json`, pela sua assinatura). O kit lê os repositórios públicos [loop-r](https://github.com/linnoff88-dev/loop-r) e [sil-loop-r](https://github.com/linnoff88-dev/sil-loop-r) em `~/projetos`, e nunca grava neles.
 
 | arquivo | aula | o que faz |
 |---|---|---|
-| `hipotese.py`, `hipoteses/` | 1 | confere os sete campos da hipêÂ³tese e calcula a amostra mêÂ­nima de um A/B |
-| `triagem/`, `novo-sistema.sh`, `medir.py` | 2, 6 | sistema de ensaio (classificador de triagem, 40 casos + 30 escondidos, sintêÂ©ticos) e a mêÂ©trica êÂºnica |
+| `hipotese.py`, `hipoteses/` | 1 | confere os sete campos da hipótese e calcula a amostra mínima de um A/B |
+| `triagem/`, `novo-sistema.sh`, `medir.py` | 2, 6 | sistema de ensaio (classificador de triagem, 40 casos + 30 escondidos, sintéticos) e a métrica única |
 | `experimento.sh`, `agente-falso.sh`, `agente-claude.sh` | 2, 6, 7 | um ciclo keep/discard com git; `GUARDA`, `ESCONDIDOS` e `RASTRO` opcionais; `MEDIR`/`MEDIDOR` para o medidor do seu repo (o results.tsv nasce sozinho, fora do git) |
-| `loopr.py` | 3 | veredito (teste z), cartêÂ£o, decidir, promover, reverter |
-| `contar-licoes.py` | 4 | mede o loop de liêÂ§êÂµes em prosa (LESSONS/FALHAS/LIMITES), sêÂ³ contagens |
-| `hooks/settings-sessionstart.json` | 5 | hook que injeta `sil.py context --brief` em cada sessêÂ£o |
+| `loopr.py` | 3 | veredito (teste z), cartão, decidir, promover, reverter |
+| `contar-licoes.py` | 4 | mede o loop de lições em prosa (LESSONS/FALHAS/LIMITES), só contagens |
+| `hooks/settings-sessionstart.json` | 5 | hook que injeta `sil.py context --brief` em cada sessão |
 | `hashes.py` | 6 | congela e confere o medidor (formato do sha256sum) |
 | `custo-ciclo.py` | 7 | custo por ciclo, custo por keep e alertas a partir do rastro |
-| `conferir-loop.py`, `montar.sh`, `loop.conf.exemplo` | 8 | confere as oito peêÂ§as do loop |
-| `blocos/`, `saidas/`, `capturar.sh` | ê¢â¬â | cada bloco "Terminal" das aulas e a saêÂ­da capturada em 19/10/2026 |
+| `conferir-loop.py`, `montar.sh`, `loop.conf.exemplo` | 8 | confere as oito peças do loop |
+| `blocos/`, `saidas/`, `capturar.sh` | — | cada bloco "Terminal" das aulas e a saída capturada em 19/10/2026 |
 
 ```bash
-git clone https://github.com/linnoff88-dev/loop-r-eng-aprende-v72 ~/projetos/loop-r-eng-aprende-v72
+git clone https://github.com/linnoff88-dev/arckhe-loop-r-eng-aprende-v72 ~/projetos/loop-r-eng-aprende-v72
 git clone https://github.com/linnoff88-dev/loop-r ~/projetos/loop-r
 git clone https://github.com/linnoff88-dev/sil-loop-r ~/projetos/sil-loop-r
 bash ~/projetos/arckhe-loop-r-eng-aprende-v72/kit/blocos/a2-ensaio.sh
 ```
 
-Os dados de vendas do exemplo do LOOP-R sêÂ£o sintêÂ©ticos (gerador com seeds escolhidos); os dados de triagem do kit tambêÂ©m.
+Os dados de vendas do exemplo do LOOP-R são sintéticos (gerador com seeds escolhidos); os dados de triagem do kit também.
 
 ## Gerar o site
 
-ConteêÂºdo em `conteudo/<idioma>/` (JSON). O HTML êÂ© gerado: `python3 gerar.py && python3 validar.py --links` (e `--lang en|es`). NêÂ£o edite o HTML êÂ  mêÂ£o. Depois de mexer num bloco de terminal: `TMPDIR=<pasta> bash kit/capturar.sh` e `python3 ~/.claude/skills/formato-curso-v72/scripts/resolver-kit.py . --conferir`.
+Conteúdo em `conteudo/<idioma>/` (JSON). O HTML é gerado: `python3 gerar.py && python3 validar.py --links` (e `--lang en|es`). Não edite o HTML à mão. Depois de mexer num bloco de terminal: `TMPDIR=<pasta> bash kit/capturar.sh` e `python3 ~/.claude/skills/formato-curso-v72/scripts/resolver-kit.py . --conferir`.
 
 ---
 
-**EN** ê¢â¬â *The Loop That Learns*, course 5 of 6 of the LOOP-R Engineering Track: numeric hypotheses, keep/discard experiments with git, A/B verdicts with guardrails, promotion and rollback, lessons that become binding rules, Goodhart, cost per cycle. Open and free (ARCKHÉ AI).
+**EN** — *The Loop That Learns*, course 5 of 6 of the LOOP-R Engineering Track: numeric hypotheses, keep/discard experiments with git, A/B verdicts with guardrails, promotion and rollback, lessons that become binding rules, Goodhart, cost per cycle. Open and free (ARCKHÉ AI).
 
-**ES** ê¢â¬â *El loop que aprende*, curso 5 de 6 de la FormaciêÂ³n LOOP-R IngenierêÂ­a: hipêÂ³tesis con nêÂºmero, experimentos keep/discard con git, veredictos A/B con barandillas, promociêÂ³n y rollback, lecciones que se vuelven reglas vinculantes, Goodhart y costo por ciclo. Abierto y gratuito (ARCKHÉ AI).
-
----
-
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
+**ES** — *El loop que aprende*, curso 5 de 6 de la Formación LOOP-R Ingeniería: hipótesis con número, experimentos keep/discard con git, veredictos A/B con barandillas, promoción y rollback, lecciones que se vuelven reglas vinculantes, Goodhart y costo por ciclo. Abierto y gratuito (ARCKHÉ AI).

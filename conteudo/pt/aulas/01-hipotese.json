@@ -120,7 +120,7 @@
         {
           "rot": "Terminal · ensaio sem custo",
           "icone": "terminal",
-          "conteudo": "K=~/projetos/arckhe-loop-r-eng-aprende-v72/kit   # git clone https://github.com/linnoff88-dev/loop-r-eng-aprende-v72 ~/projetos/loop-r-eng-aprende-v72\nfor h in vaga triagem; do\n  echo \"## $h\"; python3 $K/hipotese.py $K/hipoteses/$h.md; echo \"saída: $?\"\ndone\necho \"## vendas: conversêo 3% → 5%, 50 propostas por semana\"\npython3 $K/hipotese.py $K/hipoteses/vendas-conversao.md --por-semana 50; echo \"saída: $?\"\necho \"## vendas: resposta em 48h 20% → 30% (métrica de sinal)\"\npython3 $K/hipotese.py $K/hipoteses/vendas-resposta.md --por-semana 50 | tail -2"
+          "conteudo": "K=~/projetos/arckhe-loop-r-eng-aprende-v72/kit   # git clone https://github.com/linnoff88-dev/arckhe-loop-r-eng-aprende-v72 ~/projetos/loop-r-eng-aprende-v72\nfor h in vaga triagem; do\n  echo \"## $h\"; python3 $K/hipotese.py $K/hipoteses/$h.md; echo \"saída: $?\"\ndone\necho \"## vendas: conversêo 3% → 5%, 50 propostas por semana\"\npython3 $K/hipotese.py $K/hipoteses/vendas-conversao.md --por-semana 50; echo \"saída: $?\"\necho \"## vendas: resposta em 48h 20% → 30% (métrica de sinal)\"\npython3 $K/hipotese.py $K/hipoteses/vendas-resposta.md --por-semana 50 | tail -2"
         }
       ],
       "saida": {
@@ -255,7 +255,7 @@
         },
         {
           "t": "Curso 0, aula 6: critério de pronto de 0 a 4",
-          "href": "https://linnoff88-dev.github.io/arckhe-/",
+          "href": "https://linnoff88-dev.github.io/arckhe-loop-r-eng-aprende-v72/arckhe-/",
           "icone": "camadas"
         }
       ]
