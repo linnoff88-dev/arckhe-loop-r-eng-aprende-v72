@@ -9,7 +9,7 @@ Oito aulas para quem já usa Claude Code ou Codex no terminal: hipótese com nú
 
 ## O kit (`kit/`)
 
-Scripts pequenos (python3 + bash + git, sem pip). Os ensaios não chamam modelo; `agente-claude.sh` é o único que chama (`claude -p --tools "" --output-format json`, pela sua assinatura). O kit lê os repositórios públicos [loop-r](https://github.com/linnoff88-dev/loop-r) e [sil-loop-r](https://github.com/linnoff88-dev/sil-loop-r) em `~/projetos`, e nunca grava neles.
+Scripts pequenos (python3 + bash + git, sem pip). Os ensaios não chamam modelo; `agente-claude.sh` é o único que chama (`claude -p --tools "" --output-format json`, pela sua assinatura). O kit lê os repositórios públicos [loop-r](https://github.com/linnoff88-dev/arckhe-loop-r) e [sil-loop-r](https://github.com/linnoff88-dev/arckhe-sil-loop-r) em `~/projetos`, e nunca grava neles.
 
 | arquivo | aula | o que faz |
 |---|---|---|
@@ -26,8 +26,8 @@ Scripts pequenos (python3 + bash + git, sem pip). Os ensaios não chamam modelo;
 
 ```bash
 git clone https://github.com/linnoff88-dev/arckhe-loop-r-eng-aprende-v72 ~/projetos/loop-r-eng-aprende-v72
-git clone https://github.com/linnoff88-dev/loop-r ~/projetos/loop-r
-git clone https://github.com/linnoff88-dev/sil-loop-r ~/projetos/sil-loop-r
+git clone https://github.com/linnoff88-dev/arckhe-loop-r ~/projetos/loop-r
+git clone https://github.com/linnoff88-dev/arckhe-sil-loop-r ~/projetos/sil-loop-r
 bash ~/projetos/arckhe-loop-r-eng-aprende-v72/kit/blocos/a2-ensaio.sh
 ```
 
